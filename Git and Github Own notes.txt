@@ -1,0 +1,69 @@
+Our system are in 3 configuration 
+1. System 
+2.User
+3. Locally
+
+#Global Configuration
+------------------------
+
+1.git -v 
+2.git config --global user.name "Sagar Raj"
+3.git config --global user.email "sgrraj96@gmail.com
+4.git config --global --list
+
+Note :-to see where it store then go to this pc - c drive - users - gitconfig open 
+
+ CLI :- Command line interface 
+ GUI:- Graphical user interface 
+ Extension for git and github  :- GitGraph or 
+                                        Gitlens
+                                        git-autoconfig
+                                        github pull requests
+
+5.git config --global core.editor "code--wait"
+6.git config --global core.autocrlf true               
+
+                       Note:-   true  for windows os 
+                                input for mac os 
+
+Extra :-claude and copolite both ai is used for coding 
+
+#Locally 
+-----------
+1.git init     (working area) 
+2.git add f1.txt     (staged changes)
+          ------
+             |
+            filename with extension
+
+
+3. for first time file is made then use this below command 
+               git rm --cached f1.txt
+
+commit object have 5 things  :-
+     1.who   - author and commiter 
+     2.when  - Date & Time
+     3.parent - none (Hash)
+     4.commit  id  - 40 letter ka Alpha Numeric Characters i.e jo code likho use nikal kar bnata hai 
+     5.commit messaged - First Commmit 
+
+
+
+U means untracked 
+A means Added 
+R means Rename
+D means Deleted
+M means modified 
+! means conflict 
+
+
+
+Day -2
+--------
+using GUI -->means button click kar kar ke 
+using CLI --> means using terminal command prompt
+
+
+Working area (changes) -> staging area (staged changes) ->
+
+
