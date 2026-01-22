@@ -1,4 +1,4 @@
-Our system are in 3 configuration 
+branch_nameOur system are in 3 configuration 
 1. System 
 2.User
 3. Locally
@@ -38,7 +38,22 @@ Extra :-claude and copolite both ai is used for coding
 
 
 3. for first time file is made then use this below command 
-               git rm --cached f1.txt
+               git rm --cached f1.txt         AT 2ND TIME,   IF WE USE THIS ,THEN F1.TXT HISTORY WILL BE DELETED 
+                                                          FROM .GIT FILE AND SHOW U (UNTRACKED FILE)
+
+                         SO INTEAD OF THIS PROMPT  WE USE 
+
+    git restore --stagged f1.txt                 V.V.I
+
+4.git commit -m "FirstCommit"
+
+5.git commit --amend --no-edit
+             or
+6.git commit --amend -m "new edit commit"
+
+         IF we modify any file then files sends changes to staged changes then use commit amend then,
+not add any extra commit that means we do changes in old commit .
+     i.e  (amend means ek hi commit me sara commit krenge)
 
 commit object have 5 things  :-
      1.who   - author and commiter 
@@ -65,5 +80,66 @@ using CLI --> means using terminal command prompt
 
 
 Working area (changes) -> staging area (staged changes) ->
+
+git add .
+git commit --amend --no-edit          i.e to edit all commit in same last commit 
+
+#Rename a Branch:
+1. git branch -m main      = respectfully      (main likha hua hai jo bhi change karna hai vo name do)
+                                        as like master to main so we use main 
+git branch -M main         = forcefully        (suppose glti se main ke badle Main likh lo to ye   
+                                                  prompt use krenge )
+
+
+
+#####  How to ignore any file in github?
+1.make folder .gitignore 
+
+then write file name to ignore as like 
+   node_modules                      --- folder name so, it ignore whole folder 
+   src./*.html                -- src folder ke andar all html file  ignore 
+   src./*.css               -- src folder ke andar all css file  ignore 
+
+
+#####  if i want to open github repo in online vs code for better readability then
+ go to github -> repo -> press dot button
+
+
+# Branch command 
+
+note :- M (capital letter) means forcefully
+        m (small letter)   means respectfully
+
+Create branch 
+---------
+
+1. git branch <branch>
+2. git checkout -b  
+         or
+   git switch -c <branch_name>
+
+Rename branch
+-------
+1. git branch -m  <newBranch_name>
+2. git branch -M   <newBranch_name>
+
+delete branch 
+--------
+git branch -d <branch_name>
+git branch -D <branch_name>
+
+Delete a remote branch 
+------------
+git push origin --delete <branch_name>
+
+
+Merge
+------
+
+git merge <branch_name>
+
+To see all branches
+-----------
+git branch -a 
 
 
